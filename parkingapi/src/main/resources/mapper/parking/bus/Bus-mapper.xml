@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN"
+  "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="com.example.parkingapi.mapper.BusMapper">
+  <select id="getBusList" resultType="com.example.parkingapi.entity.Bus">
+    SELECT id,
+           geom,
+           mgrnu,
+           _차선종류,
+           _자치구,
+           _관할사업,
+           _x좌표,
+           _y좌표,
+           _설치일,
+           _교체일
+    FROM bus
+  </select>
+</mapper>

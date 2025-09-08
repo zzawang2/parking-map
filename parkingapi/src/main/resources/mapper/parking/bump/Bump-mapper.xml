@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN"
+        "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="com.example.parkingapi.mapper.BumpMapper">
+    <select id="getBumpList" resultType="com.example.parkingapi.entity.Bump">
+        SELECT id,
+               geom,
+               stat_cde,
+               mgrnu,
+               eve_cde,
+               a067_knd_c,
+               od_pe_cde,
+               gu_cde,
+               nw_pe_cde,
+               flag,
+               view_cde,
+               rod_gbn_cd,
+               tfc_bss_cd,
+               sixid,
+               esb_ymd,
+               cae_ymd,
+               hisid,
+               ctk_mgrnu,
+               hump_mgrnu,
+               frm_cde,
+               mng_agen
+        FROM bump
+    </select>
+</mapper>
